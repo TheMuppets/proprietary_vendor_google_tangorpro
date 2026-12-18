@@ -6,13 +6,13 @@ LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_DEVICE),tangorpro)
 
-$(call add-radio-file-sha1-checked,radio/abl.img,13658b247b4debf3b6808a7f83acf351e0ee3c9b)
-$(call add-radio-file-sha1-checked,radio/bl1.img,486a12f24d7af95abd14b177b960fd8a220d75e2)
-$(call add-radio-file-sha1-checked,radio/bl2.img,921d0d84a524e452bcf164cc5bbd7d8f6b909f7d)
-$(call add-radio-file-sha1-checked,radio/bl31.img,f6abcf03a1b7b3e26af9a87c108c2a628f243d8e)
-$(call add-radio-file-sha1-checked,radio/gsa.img,e65dec47127f5bc1f997882a98f72aa2e7fd24d9)
-$(call add-radio-file-sha1-checked,radio/ldfw.img,b84291be3077eb4faa12b58ba59b935985ad034e)
-$(call add-radio-file-sha1-checked,radio/pbl.img,1821605550e56a884e9b9893afe816394cd7517a)
-$(call add-radio-file-sha1-checked,radio/tzsw.img,d4f6b4d99779d6a517092e863025d70c0ea6eca3)
+$(call add-radio-file-sha1-checked,radio/abl.img,57aaa2b8ef763c599a5253e9b24f89cdd87c8510)
+$(call add-radio-file-sha1-checked,radio/bl1.img,e0850b877229bcfd587dff6fedfce62427cd2f38)
+$(call add-radio-file-sha1-checked,radio/bl2.img,d586313a75f601ce0fc3fb48ae63d186aed200e2)
+$(call add-radio-file-sha1-checked,radio/bl31.img,ea3510dca191907cf89bc26541c3e256d0beef2b)
+$(call add-radio-file-sha1-checked,radio/gsa.img,eafe65c8e9f981c5e0f4a6729dff4f9d19aab596)
+$(call add-radio-file-sha1-checked,radio/ldfw.img,f96d7b9999553b547d107ca04ff032bdbcb049ab)
+$(call add-radio-file-sha1-checked,radio/pbl.img,74cc454ade1bb82a968a377d1905a8f5f868bba0)
+$(call add-radio-file-sha1-checked,radio/tzsw.img,f2fa0c09b8fa293db087d9e8d77a43db51201b8d)
 
 endif
